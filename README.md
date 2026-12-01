@@ -45,13 +45,13 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 ## Skills &nbsp;`> ls ~/skills`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,bash,python,html,azure,aws,docker,kubernetes,kafka,mysql,wordpress,git,github,vscode&perline=8" alt="Technology icons">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,bash,python,powershell,html,azure,aws,docker,kubernetes,kafka,mysql,wordpress,git,github,vscode&perline=9" alt="Technology icons">
 </p>
 
 | Area | Skills & Technologies |
 |---|---|
-| **Operating Systems** | Linux (Ubuntu, Linux Mint, Debian, Kali), Windows Server, Windows 10/11, Active Directory |
-| **Scripting & Automation** | Bash, Python, cron scheduling, log parsing |
+| **Operating Systems** | Linux (Ubuntu, Linux Mint, Debian 13, Kali), Windows Server, Windows 10/11, Active Directory |
+| **Scripting & Automation** | Bash, Python, PowerShell, cron scheduling, log parsing |
 | **Virtualization** | VMware Workstation Pro, vSphere, VirtualBox, KVM, libvirt, virsh, VM backup and restore |
 | **Cloud** | Microsoft Azure, Amazon Web Services (AWS), load balancing, domain services, VNet peering, Private DNS, Azure Bastion |
 | **Containers & Streaming** | Docker, Kubernetes (Minikube), Apache Kafka, real-time IoT dashboards |
@@ -66,8 +66,8 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 
 | Category | Project | What it does |
 |---|---|---|
-| **Cloud (Azure)** | [**Active Directory Domain Services in Azure**](https://github.com/aabel3/Active-Directory-Domain-Services-in-Mircosoft-Azure) | Active Directory Domain Services lab in Azure: domain controller, web server and client VMs across three VNets, with Azure Bastion access |
-|  | [**Load Balancing Websites in Azure**](https://github.com/aabel3/Load-Balancing-Websites-in-Microsoft-Azure) | Load-balanced IIS websites behind an Azure internal load balancer, with VNet peering, Private DNS and Azure Bastion |
+| **Cloud (Azure)** | [**Active Directory Domain Services in Azure**](https://github.com/aabel3/Active-Directory-Domain-Services-in-Mircosoft-Azure) | Active Directory Domain Services lab in Azure: domain controller, web server and client VMs across three VNets, with Azure Bastion access, plus PowerShell scripts |
+|  | [**Load Balancing Websites in Azure**](https://github.com/aabel3/Load-Balancing-Websites-in-Microsoft-Azure) | Load-balanced IIS websites behind an Azure internal load balancer, with VNet peering, Private DNS, Azure Bastion and PowerShell scripts |
 | **Containers & Kubernetes** | [**Docker TML Kafka IoT Real-Time Dashboard**](https://github.com/aabel3/Docker-TML-Kafka-IoT-Real-Time-Dashboard) | Docker-based real-time IoT dashboard using Kafka for data streaming |
 |  | [**Kubernetes Minikube TML Dashboard Preprocessing**](https://github.com/aabel3/Kubernetes-Minikube-TML-Dashboard-Preprocessing) | Dashboard data preprocessing running on a local Kubernetes cluster with Minikube |
 | **Linux & Scripting** | [**Linux System Administrator Bash Scripts**](https://github.com/aabel3/Linux-System-Administrator-Bash-Scripts) | KVM/libvirt admin toolkit: VM backup and restore, disk monitoring, ping tests and system health checks |
