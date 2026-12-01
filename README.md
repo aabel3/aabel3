@@ -15,12 +15,13 @@
 ---
 
 ## Profile &nbsp;`> whoami`
+
 | | |
 |---|---|
 | **Name** | Avraham (Avi) Lewis Abel |
 | **Role** | Computer Systems Technician |
 | **Network** | Seneca Polytechnic, Toronto |
-| **Education** | Computer Systems Technician (CSN), Ontario College Diploma with Honours|
+| **Education** | Computer Systems Technician (CSN), Ontario College Diploma |
 | **Location** | Toronto, Ontario, Canada |
 | **Interests** | Linux, cloud infrastructure, networking, automation |
 | **Status** | Open to systems administration, network administration and IT support roles |
@@ -30,6 +31,7 @@ I graduated from the **Computer Systems Technician (CSN)** program at **Seneca P
 ---
 
 ## Education &nbsp;`> cat education.txt`
+
 **Computer Systems Technician (CSN)**, Ontario College Diploma
 Seneca Polytechnic, School of Information Technology Administration & Security
 
@@ -41,6 +43,7 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 ---
 
 ## Skills &nbsp;`> ls ~/skills`
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,bash,python,html,azure,aws,docker,kubernetes,kafka,mysql,wordpress,git,github,vscode&perline=8" alt="Technology icons">
 </p>
@@ -50,7 +53,7 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 | **Operating Systems** | Linux (Ubuntu, Linux Mint, Debian, Kali), Windows Server, Windows 10/11, Active Directory |
 | **Scripting & Automation** | Bash, Python, cron scheduling, log parsing |
 | **Virtualization** | VMware Workstation Pro, vSphere, VirtualBox, KVM, libvirt, virsh, VM backup and restore |
-| **Cloud** | Microsoft Azure, Amazon Web Services (AWS), load balancing, domain services |
+| **Cloud** | Microsoft Azure, Amazon Web Services (AWS), load balancing, domain services, VNet peering, Private DNS, Azure Bastion |
 | **Containers & Streaming** | Docker, Kubernetes (Minikube), Apache Kafka, real-time IoT dashboards |
 | **Security & AI** | Cyberthreat detection, PrivateGPT |
 | **Networking** | LAN/WAN fundamentals (Cisco and Aruba), Aruba 6300 and 2540 switch configuration, VLANs, LACP trunking, OSPF routing, DHCP, SSH, nftables firewall, wireless and software-defined networks |
@@ -60,10 +63,11 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 ---
 
 ## Projects &nbsp;`> cd ~/projects`
+
 | Category | Project | What it does |
 |---|---|---|
-| **Cloud (Azure)** | [**Active Directory Domain Services in Azure**](https://github.com/aabel3/Active-Directory-Domain-Services-in-Mircosoft-Azure) | Domain service set up in Microsoft Azure |
-|  | [**Load Balancing Websites in Azure**](https://github.com/aabel3/Load-Balancing-Websites-in-Microsoft-Azure) | Website deployment and load balancing in Microsoft Azure |
+| **Cloud (Azure)** | [**Active Directory Domain Services in Azure**](https://github.com/aabel3/Active-Directory-Domain-Services-in-Mircosoft-Azure) | Active Directory Domain Services lab in Azure: domain controller, web server and client VMs across three VNets, with Azure Bastion access |
+|  | [**Load Balancing Websites in Azure**](https://github.com/aabel3/Load-Balancing-Websites-in-Microsoft-Azure) | Load-balanced IIS websites behind an Azure internal load balancer, with VNet peering, Private DNS and Azure Bastion |
 | **Containers & Kubernetes** | [**Docker TML Kafka IoT Real-Time Dashboard**](https://github.com/aabel3/Docker-TML-Kafka-IoT-Real-Time-Dashboard) | Docker-based real-time IoT dashboard using Kafka for data streaming |
 |  | [**Kubernetes Minikube TML Dashboard Preprocessing**](https://github.com/aabel3/Kubernetes-Minikube-TML-Dashboard-Preprocessing) | Dashboard data preprocessing running on a local Kubernetes cluster with Minikube |
 | **Linux & Scripting** | [**Linux System Administrator Bash Scripts**](https://github.com/aabel3/Linux-System-Administrator-Bash-Scripts) | KVM/libvirt admin toolkit: VM backup and restore, disk monitoring, ping tests and system health checks |
@@ -79,6 +83,7 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 ---
 
 ## Roles I'm Looking For &nbsp;`> cat career_goals.txt`
+
 - Systems administrator or junior systems administrator
 - Network administrator or computer network technician
 - Technical support specialist or helpdesk support
@@ -87,6 +92,7 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 ---
 
 ## Most Used Languages &nbsp;`> cat languages.txt`
+
 <!-- languages.svg is regenerated automatically every day by .github/workflows/update-languages.yml (script: update_languages.py). Do not edit it by hand. -->
 <p align="center">
   <img src="languages.svg" width="495" alt="Most used languages across my public repositories, updated automatically">
@@ -95,5 +101,7 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 ---
 
 ## Connect &nbsp;`> ./contact.sh`
+
 Interested in working together or have an opportunity in mind? Let's connect on [LinkedIn](https://www.linkedin.com/in/avraham-abel/) or follow my work on [GitHub](https://github.com/aabel3).
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b9dc3,100:3b5998&height=100&section=footer" width="100%" alt="footer">
