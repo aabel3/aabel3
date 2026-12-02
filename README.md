@@ -57,7 +57,7 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 | **Containers & Streaming** | Docker, Kubernetes (Minikube), Apache Kafka, real-time IoT dashboards |
 | **Security & AI** | Cyberthreat detection, PrivateGPT |
 | **Networking** | LAN/WAN fundamentals (Cisco and Aruba), Aruba 6300 and 2540 switch configuration, VLANs, LACP trunking, OSPF routing, DHCP, SSH, nftables firewall, wireless and software-defined networks |
-| **Web & Databases** | HTML, Apache web server, LAMP stack, WordPress self-hosting, MySQL, MariaDB |
+| **Web & Databases** | HTML, PHP, Apache web server, LAMP stack, WordPress self-hosting, MySQL, MariaDB |
 | **Tools** | Git, GitHub, Visual Studio Code, SQL Server Management Studio 22, Microsoft Office |
 
 ---
@@ -77,7 +77,7 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 |  | [**Aruba 6300 Switch: VLANs, DHCP & SSH**](https://github.com/aabel3/Aruba-6300-Switch-VLANs-DHCP-SSH) | Aruba 6300 switch configuration covering VLAN segmentation, DHCP and secure SSH access |
 | **Python & Web** | [**Python Load Balancer Monitor**](https://github.com/aabel3/Python-Load-balancer-monitor) | Monitors the health of a load-balanced setup |
 |  | [**Python Log File Parsing**](https://github.com/aabel3/Python-Parsing-a-log-file-in-2) | Parses and analyzes log files |
-|  | [**Ubuntu LAMP Stack**](https://github.com/aabel3/Ubuntu-LAMP-Stack) | LAMP stack and self-hosted WordPress site on Ubuntu |
+|  | [**Ubuntu LAMP Stack**](https://github.com/aabel3/Ubuntu-LAMP-Stack) | Ubuntu 24.04 LAMP stack (Apache, MariaDB, PHP) with a self-hosted WordPress site and an nftables firewall |
 | **Security & AI** | [**TML Cisco Cyberthreat Detection with PrivateGPT and Docker**](https://github.com/aabel3/TML-Cisco-Cyberthreat-Detection-PrivateGPT-Docker) | Cyberthreat detection for Cisco data using PrivateGPT, deployed in Docker |
 
 ---
