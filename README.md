@@ -45,7 +45,7 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 ## Skills &nbsp;`> ls ~/skills`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,bash,python,powershell,html,azure,aws,docker,kubernetes,kafka,mysql,wordpress,git,github,vscode&perline=9" alt="Technology icons">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,bash,python,powershell,html,azure,aws,docker,kubernetes,kafka,php,mysql,wordpress,git,github,vscode&perline=9" alt="Technology icons">
 </p>
 
 | Area | Skills & Technologies |
@@ -56,7 +56,7 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 | **Cloud** | Microsoft Azure, Amazon Web Services (AWS), load balancing, domain services, VNet peering, Private DNS, Azure Bastion |
 | **Containers & Streaming** | Docker, Kubernetes (Minikube), Apache Kafka, real-time IoT dashboards |
 | **Security & AI** | Cyberthreat detection, PrivateGPT |
-| **Networking** | LAN/WAN fundamentals (Cisco and Aruba), Aruba 6300 and 2540 switch configuration, VLANs, LACP trunking, OSPF routing, DHCP, SSH, nftables firewall, wireless and software-defined networks |
+| **Networking** | LAN/WAN fundamentals (Cisco and Aruba), Aruba 6300 and 2540 switch configuration, VLANs, LACP trunking, OSPF routing, DHCP, SSH, nftables firewall, wireless LAN controllers (Cisco WLC 2504, Aruba 7005), Linksys WRT54G router setup, software-defined networks |
 | **Web & Databases** | HTML, PHP, Apache web server, LAMP stack, WordPress self-hosting, MySQL, MariaDB |
 | **Tools** | Git, GitHub, Visual Studio Code, SQL Server Management Studio 22, Microsoft Office |
 
@@ -71,13 +71,16 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 | **Containers & Kubernetes** | [**Docker TML Kafka IoT Real-Time Dashboard**](https://github.com/aabel3/Docker-TML-Kafka-IoT-Real-Time-Dashboard) | Docker-based real-time IoT dashboard using Kafka for data streaming |
 |  | [**Kubernetes Minikube TML Dashboard Preprocessing**](https://github.com/aabel3/Kubernetes-Minikube-TML-Dashboard-Preprocessing) | Dashboard data preprocessing running on a local Kubernetes cluster with Minikube |
 | **Linux & Scripting** | [**Linux System Administrator Bash Scripts**](https://github.com/aabel3/Linux-System-Administrator-Bash-Scripts) | KVM/libvirt admin toolkit: VM backup and restore, disk monitoring, ping tests and system health checks |
-|  | [**Ubuntu & Mint Deployment + Bash Basics**](https://github.com/aabel3/Ubuntu-Mint-Deployment-And-Bash-Scripting-Basics) | Linux VM deployment and Bash scripting fundamentals |
-| **Networking** | [**Aruba 6300 & 2540: LACP Trunk and Apache Web Server**](https://github.com/aabel3/Aruba-6300-2540-LACP-Trunk-and-Apache-Web-Server) | Aruba 6300 and 2540 switch configuration with an LACP trunk (link aggregation) and an Apache web server |
+|  | [**Ubuntu and Linux Mint VM Deployment with Bash Scripting**](https://github.com/aabel3/Ubuntu-and-Linux-Mint-VM-Deployment-with-Bash-Scripting) | Ubuntu and Linux Mint virtual machine deployment with Bash scripting |
+| **Networking & Wireless** | [**Aruba 6300 & 2540: LACP Trunk and Apache Web Server**](https://github.com/aabel3/Aruba-6300-2540-LACP-Trunk-and-Apache-Web-Server) | Aruba 6300 and 2540 switch configuration with an LACP trunk (link aggregation) and an Apache web server |
 |  | [**Aruba 6300 & 2540: OSPF Routing, MariaDB and nftables**](https://github.com/aabel3/Aruba-6300-2540-OSPF-Routing-MariaDB-and-nftables) | Aruba 6300 and 2540 switch configuration with OSPF dynamic routing, a MariaDB database server and an nftables firewall |
 |  | [**Aruba 6300 Switch: VLANs, DHCP & SSH**](https://github.com/aabel3/Aruba-6300-Switch-VLANs-DHCP-SSH) | Aruba 6300 switch configuration covering VLAN segmentation, DHCP and secure SSH access |
+|  | [**Aruba 7005 Mobility Controller: Basic Configuration**](https://github.com/aabel3/Aruba-7005-Mobility-Controller-Basic-Configuration) | Basic configuration of an Aruba 7005 mobility controller (wireless LAN controller) |
+|  | [**Cisco WLC 2504 Wireless LAN Controller Lab**](https://github.com/aabel3/Cisco-WLC-2504-Wireless-LAN-Controller-Lab) | Lab configuring a Cisco 2504 wireless LAN controller (WLC) for a managed wireless network |
+|  | [**Linksys WRT54G Wireless Router Configuration**](https://github.com/aabel3/Linksys-WRT54G-Wireless-Router-Configuration) | Configuration of a Linksys WRT54G wireless router |
 | **Python & Web** | [**LAMP Stack and WordPress on Ubuntu**](https://github.com/aabel3/LAMP-Stack-and-WordPress-on-Ubuntu) | Ubuntu 24.04 LAMP stack (Apache, MariaDB, PHP) with a self-hosted WordPress site and an nftables firewall |
+|  | [**Python Apache Log Analyzer**](https://github.com/aabel3/Python-Apache-Log-Analyzer) | Python tool that parses and analyzes Apache web server logs |
 |  | [**Python Load Balancer Monitor**](https://github.com/aabel3/Python-Load-balancer-monitor) | Monitors the health of a load-balanced setup |
-|  | [**Python Log File Parsing**](https://github.com/aabel3/Python-Parsing-a-log-file-in-2) | Parses and analyzes log files |
 | **Security & AI** | [**TML Cisco Cyberthreat Detection with PrivateGPT and Docker**](https://github.com/aabel3/TML-Cisco-Cyberthreat-Detection-PrivateGPT-Docker) | Cyberthreat detection for Cisco data using PrivateGPT, deployed in Docker |
 
 ---
