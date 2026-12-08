@@ -53,7 +53,7 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 | **Operating Systems** | Linux (Ubuntu, Linux Mint, Debian 13, Kali), Windows Server, Windows 10/11, Active Directory |
 | **Scripting & Automation** | Bash, Python, PowerShell, cron scheduling, log parsing |
 | **Virtualization** | VMware Workstation Pro, vSphere, VirtualBox, KVM, libvirt, virsh, VM backup and restore |
-| **Cloud** | Microsoft Azure, Amazon Web Services (AWS), load balancing, domain services, VNet peering, Private DNS, Azure Bastion |
+| **Cloud** | Microsoft Azure, Amazon Web Services (AWS), load balancing, domain services, VNet peering, Private DNS, Azure Bastion, Traffic Manager, point-to-site VPN, file share backup |
 | **Containers & Streaming** | Docker, Kubernetes (Minikube), Apache Kafka, real-time IoT dashboards |
 | **Security & AI** | Cyberthreat detection, PrivateGPT |
 | **Networking** | LAN/WAN fundamentals (Cisco and Aruba), Aruba 6300 and 2540 switch configuration, VLANs, LACP trunking, OSPF routing, DHCP, SSH, nftables firewall, wireless LAN controllers (Cisco WLC 2504, Aruba 7005), Linksys WRT54G router setup, software-defined networks |
@@ -67,7 +67,9 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 | Category | Project | What it does |
 |---|---|---|
 | **Cloud (Azure)** | [**Active Directory Domain Services in Azure**](https://github.com/aabel3/Active-Directory-Domain-Services-in-Mircosoft-Azure) | Active Directory Domain Services lab in Azure: domain controller, web server and client VMs across three VNets, with Azure Bastion access, plus PowerShell scripts |
+|  | [**Global Load Balancing with Traffic Manager in Azure**](https://github.com/aabel3/Global-Load-Balancing-with-Traffic-Manager-in-Microsoft-Azure) | Global load balancing of websites with Azure Traffic Manager |
 |  | [**Load Balancing Websites in Azure**](https://github.com/aabel3/Load-Balancing-Websites-in-Microsoft-Azure) | Load-balanced IIS websites behind an Azure internal load balancer, with VNet peering, Private DNS, Azure Bastion and PowerShell scripts |
+|  | [**Point-to-Site VPN and File Share Backup in Azure**](https://github.com/aabel3/Point-to-Site-VPN-and-File-Share-Backup-in-Microsoft-Azure) | Point-to-site (P2S) VPN access to an Azure virtual network, plus Azure file share backup |
 | **Containers & Kubernetes** | [**Docker TML Kafka IoT Real-Time Dashboard**](https://github.com/aabel3/Docker-TML-Kafka-IoT-Real-Time-Dashboard) | Docker-based real-time IoT dashboard using Kafka for data streaming |
 |  | [**Kubernetes Minikube TML Dashboard Preprocessing**](https://github.com/aabel3/Kubernetes-Minikube-TML-Dashboard-Preprocessing) | Dashboard data preprocessing running on a local Kubernetes cluster with Minikube |
 | **Linux & Scripting** | [**Linux System Administrator Bash Scripts**](https://github.com/aabel3/Linux-System-Administrator-Bash-Scripts) | KVM/libvirt admin toolkit: VM backup and restore, disk monitoring, ping tests and system health checks |
