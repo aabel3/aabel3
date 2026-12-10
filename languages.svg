@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="200" viewBox="0 0 495 200" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="230" viewBox="0 0 495 230" role="img" aria-labelledby="title desc">
   <title id="title">Most Used Languages</title>
-  <desc id="desc">Shell 47.52%, Python 26.38%, PowerShell 20.13%, HTML 4.12%, Vim Snippet 1.25%, PHP 0.60%</desc>
+  <desc id="desc">Shell 51.12%, Python 23.42%, PowerShell 17.87%, HTML 3.66%, TSQL 2.29%, Vim Snippet 1.11%, Other 0.53%</desc>
   <defs>
     <clipPath id="bar">
       <rect x="25" y="62" width="445" height="12" rx="6"/>
@@ -8,7 +8,7 @@
   </defs>
 
   <!-- Card -->
-  <rect x="0.5" y="0.5" width="494" height="199" rx="8" fill="#ffffff" stroke="#3b5998"/>
+  <rect x="0.5" y="0.5" width="494" height="229" rx="8" fill="#ffffff" stroke="#3b5998"/>
   <rect x="0.5" y="0.5" width="494" height="6" rx="3" fill="#3b5998"/>
 
   <!-- Title -->
@@ -17,27 +17,30 @@
   <!-- Stacked bar -->
   <g clip-path="url(#bar)">
     <rect x="25" y="62" width="445" height="12" fill="#e9ebee"/>
-    <rect x="25.00" y="62" width="211.47" height="12" fill="#3b5998"/>
-    <rect x="236.47" y="62" width="117.40" height="12" fill="#8b9dc3"/>
-    <rect x="353.86" y="62" width="89.57" height="12" fill="#2f4373"/>
-    <rect x="443.43" y="62" width="18.33" height="12" fill="#4267b2"/>
-    <rect x="461.76" y="62" width="5.58" height="12" fill="#b3bfd9"/>
-    <rect x="467.35" y="62" width="2.65" height="12" fill="#5b74a8"/>
+    <rect x="25.00" y="62" width="227.48" height="12" fill="#3b5998"/>
+    <rect x="252.48" y="62" width="104.23" height="12" fill="#8b9dc3"/>
+    <rect x="356.71" y="62" width="79.52" height="12" fill="#2f4373"/>
+    <rect x="436.23" y="62" width="16.27" height="12" fill="#4267b2"/>
+    <rect x="452.50" y="62" width="10.19" height="12" fill="#b3bfd9"/>
+    <rect x="462.69" y="62" width="4.96" height="12" fill="#5b74a8"/>
+    <rect x="467.64" y="62" width="2.36" height="12" fill="#c4c9d4"/>
   </g>
 
   <!-- Legend -->
   <g font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#333333">
     <circle cx="31" cy="107" r="5" fill="#3b5998"/>
-    <text x="45" y="111">Shell 47.52%</text>
+    <text x="45" y="111">Shell 51.12%</text>
     <circle cx="256" cy="107" r="5" fill="#8b9dc3"/>
-    <text x="270" y="111">Python 26.38%</text>
+    <text x="270" y="111">Python 23.42%</text>
     <circle cx="31" cy="137" r="5" fill="#2f4373"/>
-    <text x="45" y="141">PowerShell 20.13%</text>
+    <text x="45" y="141">PowerShell 17.87%</text>
     <circle cx="256" cy="137" r="5" fill="#4267b2"/>
-    <text x="270" y="141">HTML 4.12%</text>
+    <text x="270" y="141">HTML 3.66%</text>
     <circle cx="31" cy="167" r="5" fill="#b3bfd9"/>
-    <text x="45" y="171">Vim Snippet 1.25%</text>
+    <text x="45" y="171">TSQL 2.29%</text>
     <circle cx="256" cy="167" r="5" fill="#5b74a8"/>
-    <text x="270" y="171">PHP 0.60%</text>
+    <text x="270" y="171">Vim Snippet 1.11%</text>
+    <circle cx="31" cy="197" r="5" fill="#c4c9d4"/>
+    <text x="45" y="201">Other 0.53%</text>
   </g>
 </svg>
