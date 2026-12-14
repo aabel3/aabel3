@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b5998,100:8b9dc3&height=200&section=header&text=AVRAHAM%20ABEL&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Computer%20Systems%20Technician%20%7C%20Linux%20%7C%20Cloud%20%7C%20Networking&descAlignY=60&descSize=16" width="100%" alt="Avraham Lewis Abel banner">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b5998,100:8b9dc3&height=240&section=header&text=AVRAHAM%20ABEL&fontColor=ffffff&fontSize=70&fontAlignY=36&desc=Computer%20Systems%20Technician%20%7C%20Linux%20%7C%20Cloud%20%7C%20Networking&descAlignY=62&descSize=26" width="100%" alt="Avraham Lewis Abel banner">
 
 <p align="center">
   <a href="https://github.com/aabel3">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=4267B2&background=00000000&center=true&vCenter=true&width=700&lines=Linux+%26+Windows+Server+Administration;Cloud+Services+on+Azure+and+AWS;Networking%2C+Security+%26+Automation;Open+to+new+opportunities" alt="Focus areas">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=28&duration=3200&pause=1000&color=4267B2&background=00000000&center=true&vCenter=true&width=800&height=60&lines=Linux+%26+Windows+Server+Administration;Cloud+Services+on+Azure+and+AWS;Networking%2C+Security+%26+Automation;Open+to+new+opportunities" alt="Focus areas">
   </a>
 </p>
 
@@ -45,7 +45,7 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 ## Skills &nbsp;`> ls ~/skills`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,bash,python,powershell,html,azure,aws,docker,kubernetes,kafka,php,mysql,wordpress,git,github,vscode&perline=9" alt="Technology icons">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,bash,python,powershell,html,azure,aws,docker,kubernetes,kafka,php,mysql,wordpress,git,github,vscode&perline=9" width="720" alt="Technology icons">
 </p>
 
 | Area | Skills & Technologies |
@@ -64,12 +64,12 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 
 ## Projects &nbsp;`> cd ~/projects`
 
-### Cloud (Amazon Web Services (AWS))
+### Cloud (AWS)
 
 | Project | What it does |
 |---|---|
-| [**Load Balancing with iptables and Apache on Amazon Web Services**](https://github.com/aabel3/Load-Balancing-with-iptables-and-Apache-on-AWS) | Load balancing Apache web servers on AWS using iptables |
-| [**Roundcube Webmail with RDS MariaDB on Amazon Web Services**](https://github.com/aabel3/Roundcube-Webmail-with-RDS-MariaDB-on-Amazon-Web-Services) | Roundcube webmail server on AWS backed by an Amazon RDS MariaDB database |
+| [**Load Balancing with iptables and Apache on AWS**](https://github.com/aabel3/Load-Balancing-with-iptables-and-Apache-on-AWS) | Load balancing Apache web servers on AWS using iptables |
+| [**Roundcube Webmail with RDS MariaDB on AWS**](https://github.com/aabel3/Roundcube-Webmail-with-RDS-MariaDB-on-Amazon-Web-Services) | Roundcube webmail server on AWS backed by an Amazon RDS MariaDB database |
 
 ### Cloud (Azure)
 
@@ -139,7 +139,7 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 
 <!-- languages.svg is regenerated automatically every day by .github/workflows/update-languages.yml (script: update_languages.py). Do not edit it by hand. -->
 <p align="center">
-  <img src="languages.svg" width="495" alt="Most used languages across my public repositories, updated automatically">
+  <img src="languages.svg" width="640" alt="Most used languages across my public repositories, updated automatically">
 </p>
 
 ---
