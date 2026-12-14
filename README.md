@@ -55,20 +55,28 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 | **Virtualization** | VMware Workstation Pro, vSphere, VirtualBox, KVM, libvirt, virsh, VM backup and restore |
 | **Cloud** | Microsoft Azure, Amazon Web Services (AWS), load balancing, domain services, VNet peering, Private DNS, Azure Bastion, Traffic Manager, point-to-site VPN, file share backup |
 | **Containers & Streaming** | Docker, Kubernetes (Minikube), Apache Kafka, real-time IoT dashboards |
-| **Security & AI** | Cyberthreat detection, PrivateGPT |
-| **Networking** | LAN/WAN fundamentals (Cisco and Aruba), Aruba 6300 and 2540 switch configuration, VLANs, LACP trunking, OSPF routing, DHCP, SSH, nftables firewall, wireless LAN controllers (Cisco WLC 2504, Aruba 7005), Linksys WRT54G router setup, software-defined networks |
-| **Web & Databases** | HTML, PHP, Apache web server, LAMP stack, WordPress self-hosting, MySQL, MariaDB |
+| **Security & AI** | IPFire virtual firewall, iptables, nftables, Splunk (SIEM and SOAR), incident response, cyberthreat detection, PrivateGPT |
+| **Networking** | LAN/WAN fundamentals (Cisco and Aruba), Aruba 6300 and 2540 switch configuration, VLANs, LACP trunking, OSPF routing, DHCP, SSH, nftables firewall, wireless LAN controllers (Cisco WLC 2504, Aruba 7005), Linksys WRT54G router setup, software-defined networking (SDN) with Mininet and Packet Tracer |
+| **Web & Databases** | HTML, PHP, Apache web server, LAMP stack, WordPress self-hosting, Roundcube webmail, MySQL, MariaDB, Amazon RDS, Azure database administration |
 | **Tools** | Git, GitHub, Visual Studio Code, SQL Server Management Studio 22, Microsoft Office |
 
 ---
 
 ## Projects &nbsp;`> cd ~/projects`
 
+### Cloud (Amazon Web Services (AWS))
+
+| Project | What it does |
+|---|---|
+| [**Load Balancing with iptables and Apache on Amazon Web Services**](https://github.com/aabel3/Load-Balancing-with-iptables-and-Apache-on-AWS) | Load balancing Apache web servers on AWS using iptables |
+| [**Roundcube Webmail with RDS MariaDB on Amazon Web Services**](https://github.com/aabel3/Roundcube-Webmail-with-RDS-MariaDB-on-Amazon-Web-Services) | Roundcube webmail server on AWS backed by an Amazon RDS MariaDB database |
+
 ### Cloud (Azure)
 
 | Project | What it does |
 |---|---|
 | [**Active Directory Domain Services in Azure**](https://github.com/aabel3/Active-Directory-Domain-Services-in-Mircosoft-Azure) | Active Directory Domain Services lab in Azure: domain controller, web server and client VMs across three VNets, with Azure Bastion access, plus PowerShell scripts |
+| [**Database Administration in Azure**](https://github.com/aabel3/Database-Administration-in-Microsoft-Azure) | Database administration in Microsoft Azure |
 | [**Global Load Balancing with Traffic Manager in Azure**](https://github.com/aabel3/Global-Load-Balancing-with-Traffic-Manager-in-Microsoft-Azure) | Global load balancing of websites with Azure Traffic Manager |
 | [**Load Balancing Websites in Azure**](https://github.com/aabel3/Load-Balancing-Websites-in-Microsoft-Azure) | Load-balanced IIS websites behind an Azure internal load balancer, with VNet peering, Private DNS, Azure Bastion and PowerShell scripts |
 | [**Point-to-Site VPN and File Share Backup in Azure**](https://github.com/aabel3/Point-to-Site-VPN-and-File-Share-Backup-in-Microsoft-Azure) | Point-to-site (P2S) VPN access to an Azure virtual network, plus Azure file share backup |
@@ -97,6 +105,8 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 | [**Aruba 7005 Mobility Controller: Basic Configuration**](https://github.com/aabel3/Aruba-7005-Mobility-Controller-Basic-Configuration) | Basic configuration of an Aruba 7005 mobility controller (wireless LAN controller) |
 | [**Cisco WLC 2504 Wireless LAN Controller Lab**](https://github.com/aabel3/Cisco-WLC-2504-Wireless-LAN-Controller-Lab) | Lab configuring a Cisco 2504 wireless LAN controller (WLC) for a managed wireless network |
 | [**Linksys WRT54G Wireless Router Configuration**](https://github.com/aabel3/Linksys-WRT54G-Wireless-Router-Configuration) | Configuration of a Linksys WRT54G wireless router |
+| [**Mininet Topologies and Packet Tracer Torus Lab**](https://github.com/aabel3/Mininet-Topologies-and-Packet-Tracer-Torus-Lab) | Network topologies built with Mininet, plus a torus topology lab in Cisco Packet Tracer |
+| [**Packet Tracer SDN Network Controller Lab**](https://github.com/aabel3/PacketTracer-SDN-Network-Controller-Lab) | Software-defined networking (SDN) lab in Cisco Packet Tracer using an SDN network controller |
 
 ### Python & Web
 
@@ -110,6 +120,8 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 
 | Project | What it does |
 |---|---|
+| [**IPFire Virtual Firewall Lab**](https://github.com/aabel3/IPFire-Virtual-Firewall-Lab) | Lab deploying and configuring the IPFire firewall in a virtual environment |
+| [**Splunk SIEM and SOAR Incident Response Lab**](https://github.com/aabel3/Splunk-SIEM-and-SOAR-Incident-Response-Lab) | Incident response lab using Splunk for SIEM and SOAR |
 | [**TML Cisco Cyberthreat Detection with PrivateGPT and Docker**](https://github.com/aabel3/TML-Cisco-Cyberthreat-Detection-PrivateGPT-Docker) | Cyberthreat detection for Cisco data using PrivateGPT, deployed in Docker |
 
 ---
