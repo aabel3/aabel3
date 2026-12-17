@@ -50,15 +50,15 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 
 | Area | Skills & Technologies |
 |---|---|
-| **Operating Systems** | Linux (Ubuntu, Linux Mint, Debian 13, Kali), Windows Server, Windows 10/11, Active Directory |
-| **Scripting & Automation** | Bash, Python, PowerShell, cron scheduling, log parsing |
-| **Virtualization** | VMware Workstation Pro, vSphere, VirtualBox, KVM, libvirt, virsh, VM backup and restore |
-| **Cloud** | Microsoft Azure, Amazon Web Services (AWS), load balancing, domain services, VNet peering, Private DNS, Azure Bastion, Traffic Manager, point-to-site VPN, file share backup |
-| **Containers & Streaming** | Docker, Kubernetes (Minikube), Apache Kafka, real-time IoT dashboards |
-| **Security & AI** | AlienVault OSSIM (SIEM), IPFire virtual firewall, iptables, nftables, Splunk (SIEM and SOAR), incident response, cyberthreat detection, PrivateGPT |
-| **Networking** | LAN/WAN fundamentals (Cisco and Aruba), Aruba 6300 and 2540 switch configuration, VLANs, LACP trunking, OSPF routing, DHCP, SSH, nftables firewall, wireless LAN controllers (Cisco WLC 2504, Aruba 7005), Linksys WRT54G router setup, software-defined networking (SDN) with Mininet and Packet Tracer |
-| **Web & Databases** | HTML, PHP, Apache web server, LAMP stack, WordPress self-hosting, Roundcube webmail, MySQL, MariaDB, Amazon RDS, Azure database administration |
-| **Tools** | Git, GitHub, Visual Studio Code, SQL Server Management Studio 22, Microsoft Office |
+| **Operating Systems** | Linux (Ubuntu, Mint, Debian, Kali), Windows Server, Windows 10/11, Active Directory |
+| **Scripting & Automation** | Bash, Python, PowerShell, cron |
+| **Virtualization** | VMware, VirtualBox, KVM/libvirt |
+| **Cloud** | Azure, AWS, load balancing, VPN, Private DNS, Bastion |
+| **Containers & Streaming** | Docker, Kubernetes, Minikube, Kafka |
+| **Security & AI** | Splunk, AlienVault OSSIM, IPFire, iptables, nftables, PrivateGPT |
+| **Networking** | Cisco, Aruba, VLANs, LACP, OSPF, DHCP, SSH, wireless controllers, SDN |
+| **Web & Databases** | HTML, PHP, Apache, LAMP, WordPress, MySQL, MariaDB, Amazon RDS |
+| **Tools** | Git, GitHub, VS Code, SQL Server Management Studio, Microsoft Office |
 
 ---
 
