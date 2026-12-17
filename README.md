@@ -55,7 +55,7 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 | **Virtualization** | VMware Workstation Pro, vSphere, VirtualBox, KVM, libvirt, virsh, VM backup and restore |
 | **Cloud** | Microsoft Azure, Amazon Web Services (AWS), load balancing, domain services, VNet peering, Private DNS, Azure Bastion, Traffic Manager, point-to-site VPN, file share backup |
 | **Containers & Streaming** | Docker, Kubernetes (Minikube), Apache Kafka, real-time IoT dashboards |
-| **Security & AI** | IPFire virtual firewall, iptables, nftables, Splunk (SIEM and SOAR), incident response, cyberthreat detection, PrivateGPT |
+| **Security & AI** | AlienVault OSSIM (SIEM), IPFire virtual firewall, iptables, nftables, Splunk (SIEM and SOAR), incident response, cyberthreat detection, PrivateGPT |
 | **Networking** | LAN/WAN fundamentals (Cisco and Aruba), Aruba 6300 and 2540 switch configuration, VLANs, LACP trunking, OSPF routing, DHCP, SSH, nftables firewall, wireless LAN controllers (Cisco WLC 2504, Aruba 7005), Linksys WRT54G router setup, software-defined networking (SDN) with Mininet and Packet Tracer |
 | **Web & Databases** | HTML, PHP, Apache web server, LAMP stack, WordPress self-hosting, Roundcube webmail, MySQL, MariaDB, Amazon RDS, Azure database administration |
 | **Tools** | Git, GitHub, Visual Studio Code, SQL Server Management Studio 22, Microsoft Office |
@@ -120,6 +120,7 @@ Seneca Polytechnic, School of Information Technology Administration & Security
 
 | Project | What it does |
 |---|---|
+| [**Cyber Attack Detection with AlienVault OSSIM**](https://github.com/aabel3/Cyber-Attack-Detection-with-AlientVault-OSSIM) | Cyber attack detection lab using the AlienVault OSSIM SIEM |
 | [**IPFire Virtual Firewall Lab**](https://github.com/aabel3/IPFire-Virtual-Firewall-Lab) | Lab deploying and configuring the IPFire firewall in a virtual environment |
 | [**Splunk SIEM and SOAR Incident Response Lab**](https://github.com/aabel3/Splunk-SIEM-and-SOAR-Incident-Response-Lab) | Incident response lab using Splunk for SIEM and SOAR |
 | [**TML Cisco Cyberthreat Detection with PrivateGPT and Docker**](https://github.com/aabel3/TML-Cisco-Cyberthreat-Detection-PrivateGPT-Docker) | Cyberthreat detection for Cisco data using PrivateGPT, deployed in Docker |
